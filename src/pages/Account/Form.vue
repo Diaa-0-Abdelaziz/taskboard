@@ -2,7 +2,7 @@
     <div class="bg-white rounded-lg shadow-sm p-5  my-5">
         <h2 class="text-lg font-bold text-[20px] my-2! text-[#262626]">Account Settings</h2>
         <a-form :model="formState" name="employeeForm" autocomplete="off" @finish="onFinish">
-            <a-row gutter="16" class="my-5">
+            <a-row :gutter="16" class="my-5">
                 <!-- First Name -->
                 <a-col :span="12">
                     <a-form-item label="First Name" name="firstName" label-align="top">
@@ -18,7 +18,7 @@
                 </a-col>
             </a-row>
 
-            <a-row gutter="16" class="my-5">
+            <a-row :gutter="16" class="my-5">
                 <!-- Employee ID -->
                 <a-col :span="12">
                     <a-form-item label="Employee ID" name="employeeId" label-align="top">
@@ -38,7 +38,7 @@
                 </a-col>
             </a-row>
 
-            <a-row gutter="16" class="my-5">
+            <a-row :gutter="16" class="my-5">
                 <!-- Email -->
                 <a-col :span="12">
                     <a-form-item label="Email" name="email" label-align="top">

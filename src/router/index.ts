@@ -16,6 +16,16 @@ const router = createRouter({
       component: () => import('@/pages/Account/List.vue'),
     },
     {
+      path: '/settings',
+      name: 'settings',
+      component: () => import('@/pages/Settings/List.vue'),
+    },
+     {
+      path: '/calendar',
+      name: 'calendar',
+      component: () => import('@/pages/Calendar/List.vue'),
+    },
+    {
       path: '/:pathMatch(.*)*',
       name: 'NotFound',
       component: NotFound,
